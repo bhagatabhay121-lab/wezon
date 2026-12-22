@@ -53,12 +53,12 @@
   </nav>
   <h1>Privacy Policy</h1>
   <div class="meta">WeZon &middot; social app with posts, Vision videos, stories, chats, channels and bots<br>
-  Policy version 2026-12-14-1 &middot; Effective 14 December 2026 &middot; Applies to the WeZon app for users in India and in any other country<br>
-  Related: <a href="terms.html">Terms of Service</a> &middot; <a href="delete-account.html">Delete your account and data</a></div>
+  Policy version 2026-12-22-1 &middot; Effective 22 December 2026 &middot; Applies to the WeZon app for users in India and in any other country<br>
+  Related: <a href="terms.html">Terms of Service</a> &middot; <a href="delete-account.html">Delete your account and data</a> &middot; <a href="child-safety-standards.html">Child Safety</a></div>
 </header>
 
 <div class="note">
-  <strong>In short.</strong> We keep your sign-in details, your profile and what you post, send and save so that WeZon works for you and your followers. We do not sell your data. Messages are stored on our servers and are <strong>not</strong> end-to-end encrypted. The app shows ads from Google AdMob; personalised ads are <strong>off</strong> until you switch them on. If you use earnings, we also keep your balance and the payout details you enter. We do not read your contacts, SMS or call logs, and we use your camera, microphone, photos and location only when you use that feature. You can copy your data, correct it, withdraw your choices, or delete your account at any time from <em>Settings &rarr; Privacy centre</em> and <em>Settings &rarr; Account &rarr; Delete account</em>.
+  <strong>In short.</strong> We keep your sign-in details, your profile and what you post, send and save so that WeZon works for you and your followers. We do not sell your data. Messages are stored on our servers and are <strong>not</strong> end-to-end encrypted. The app shows ads from Google AdMob; personalised ads are <strong>off</strong> until you switch them on. WeZon has no payments, wallet or earnings, so we do not collect bank, UPI or card details. We do not read your contacts, SMS or call logs, and we use your camera, microphone, photos and location for the features you choose to use. If you start <strong>live location</strong>, it keeps updating while the app is in the background until it ends or you stop it. You can copy your data, correct it, withdraw your choices, or delete your account at any time from <em>Settings &rarr; Privacy centre</em> and <em>Settings &rarr; Sign-in methods and sign out &rarr; Delete account</em>.
 </div>
 
 <nav class="toc">
@@ -74,7 +74,7 @@
     <li><a href="#sdk">Services and companies that handle data</a></li>
     <li><a href="#visible">Who can see what you share</a></li>
     <li><a href="#bots">Bots and AI</a></li>
-    <li><a href="#earnings">Earnings and payouts</a></li>
+    <li><a href="#payments">Payments and money</a></li>
     <li><a href="#share">Sharing and disclosure</a></li>
     <li><a href="#abroad">Storage location and transfers outside India</a></li>
     <li><a href="#retention">How long we keep data</a></li>
@@ -92,7 +92,7 @@
 
 <section id="who">
   <h2>1. Who we are</h2>
-  <p>WeZon is published by <strong>Abhay Bhagat</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;). We decide why and how your personal data is used in the app, so we are the <em>Data Fiduciary</em> under the Digital Personal Data Protection Act, 2023. WeZon lets you post photos and videos, share short Vision videos and stories, chat with people and groups, follow channels, use bots, and, if you choose, earn money from ads and activity.</p>
+  <p>WeZon is published by <strong>Abhay Bhagat</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;). We decide why and how your personal data is used in the app, so we are the <em>Data Fiduciary</em> under the Digital Personal Data Protection Act, 2023. WeZon lets you post photos and videos, share short Vision videos and stories, use camera filters and effects, add music, chat with people and groups, run and follow channels, and create and use bots. WeZon is free and is supported by ads; it does not pay users.</p>
   <p>Privacy contact and grievance contact: <a href="mailto:abhaybhagat170@gmail.com">abhaybhagat170@gmail.com</a> (see section 23).</p>
 </section>
 
@@ -110,32 +110,36 @@
     <tr><td><strong>Profile:</strong> username, display name, and the optional photo, bio, link, country, language and interests you add</td><td>You enter it</td><td>Show your profile, set your language, suggest people and content, let people find you</td><td>Username and name required; the rest optional</td></tr>
     <tr><td><strong>Content you create:</strong> posts, Vision videos, stories, comments, likes, saves, channel posts, and the photos, videos, audio and files you upload with their captions and tags</td><td>You create it</td><td>Store it and show it to the audience you choose</td><td>Only if you use the feature</td></tr>
     <tr><td><strong>Sounds:</strong> sounds you pick or save, and the audio taken from a video you publish. Audio of <em>public</em> videos from <em>public</em> accounts can be added to the sound library so others can use it</td><td>The app, when you publish</td><td>Sound library, &ldquo;Use this sound&rdquo;, original-sound labels</td><td>Only if you use the feature</td></tr>
-    <tr><td><strong>Messages:</strong> text, voice messages, files, GIFs, polls, stickers, view-once media, shared locations and shared profile cards sent in chats, groups and broadcast lists; delivery and read receipts, typing status, starred messages, chat settings and drafts</td><td>You send or set it</td><td>Deliver your conversations. Messages are stored on our servers and are <strong>not</strong> end-to-end encrypted</td><td>Only if you chat</td></tr>
-    <tr><td><strong>Online status and last seen</strong></td><td>The app, while it is open</td><td>Show people you share a chat with whether you are online. Switch it off in <em>Settings &rarr; Show activity status</em>; then nothing is written and any old status is removed</td><td>Optional</td></tr>
+    <tr><td><strong>Messages:</strong> text, voice messages, files, GIFs, polls, stickers, view-once media, shared and live locations and shared profile cards sent in chats, groups and broadcast lists; scheduled messages, reactions, group invite links and join requests; delivery and read receipts, typing status, starred messages, chat settings and drafts</td><td>You send or set it</td><td>Deliver your conversations. Messages are stored on our servers and are <strong>not</strong> end-to-end encrypted</td><td>Only if you chat</td></tr>
+    <tr><td><strong>Online status and last seen</strong></td><td>The app, while it is open</td><td>Show people you share a chat with whether you are online. Switch it off in <em>Settings &rarr; Activity status</em>; then nothing is written and any old status is removed</td><td>Optional</td></tr>
     <tr><td><strong>Connections and safety data:</strong> who you follow, followers, follow requests, blocks, mutes, restrictions, and reports you file or that are filed about you</td><td>You or other users</td><td>Apply your privacy choices and keep the community safe</td><td>Automatic</td></tr>
-    <tr><td><strong>Views and activity:</strong> which posts and Vision videos you viewed; the time and day you used the app (at most once every 10 minutes); who viewed your stories</td><td>The app</td><td>Show view counts and story viewers; count daily and monthly active users; earnings and fraud checks</td><td>Automatic</td></tr>
+    <tr><td><strong>Views and activity:</strong> which posts and Vision videos you viewed; the time and day you used the app (at most once every 10 minutes); who viewed your stories</td><td>The app</td><td>Show view counts and story viewers; count daily and monthly active users; abuse and fraud checks</td><td>Automatic</td></tr>
     <tr><td><strong>Notification data:</strong> a push token for each device where you allow notifications, and your notification settings</td><td>Your phone, after you allow notifications</td><td>Send notifications</td><td>Optional</td></tr>
     <tr><td><strong>Search data:</strong> your recent searches</td><td>You type them</td><td>Show your search history so you can reuse or clear it</td><td>Automatic</td></tr>
-    <tr><td><strong>Location:</strong> a location pin or live location, only when you choose to send it in a chat; place names you search for in the map</td><td>Your phone, at that moment</td><td>Show your location in the chat you chose. Live location is sent only while you keep sharing and stops when you stop. Location data inside photos is removed before upload</td><td>Only if you use the feature</td></tr>
-    <tr><td><strong>Earnings data:</strong> balance, earnings history, ad-session records used to prevent fraud, withdrawal requests, and the payout details you enter (account holder name, bank account number and IFSC, or UPI ID)</td><td>The app and our server; you enter payout details</td><td>Calculate and pay out earnings; prevent fraud; keep tax and accounting records</td><td>Only if you use earnings; payout details only if you withdraw</td></tr>
-    <tr><td><strong>Advertising data:</strong> your device advertising ID, ad requests and whether an ad was shown or tapped, approximate region from your IP address, device and app information</td><td>Google AdMob, while ads are shown</td><td>Show, secure and measure ads</td><td>Automatic</td></tr>
+    <tr><td><strong>Location:</strong> a location pin or live location that you choose to send in a chat; places you pick or search for in the map or add as a sticker</td><td>Your phone, when you send a pin or while you share live location</td><td>Show the location to the people you chose. A pin is read once, when you tap Send. Live location keeps updating until the time you chose ends or you stop it, <strong>including while WeZon is in the background</strong> (your phone shows a notification or location indicator). It is never used for ads. Location data inside photos is removed before upload</td><td>Only if you use the feature</td></tr>
+    <tr><td><strong>Camera effects:</strong> the camera picture, and the positions of faces and the outline of a person found in it; a background picture you pick</td><td>Your phone, while the WeZon camera is open with an effect, beauty or background option</td><td>Draw filters, face effects, beauty and backgrounds. This is done <strong>on your phone</strong>. We do not receive or store face positions or outlines, and they are not used to identify anyone. The finished photo or video is uploaded only if you share it</td><td>Only if you use these options</td></tr>
+    <tr><td><strong>Music:</strong> the song or artist you search for, your country, and the songs you use or save</td><td>You type, pick or save them</td><td>Show country charts and search results and add a 30-second song preview to your content</td><td>Only if you use music</td></tr>
+    <tr><td><strong>Interactive stickers:</strong> poll votes, answers to question stickers, slider ratings, &ldquo;Add Yours&rdquo; replies, reactions and story replies</td><td>You respond to a post or story</td><td>Show results and give your response to the author</td><td>Only if you respond</td></tr>
+    <tr><td><strong>Channels:</strong> channels you create, join or request to join; your role, posts, comments, reactions, poll votes and views</td><td>You create or use a channel</td><td>Run channels and show owners and admins their statistics</td><td>Only if you use channels</td></tr>
+    <tr><td><strong>Advertising data:</strong> your device advertising ID, ad requests and whether an ad was shown or tapped, approximate region from your IP address, device and app information</td><td>Google AdMob, while ads are shown</td><td>Show, secure and measure ads (native ads in lists, a full-screen ad before an upload, and a rewarded ad before channel content; see section 20)</td><td>Automatic</td></tr>
     <tr><td><strong>Privacy choices and requests:</strong> notice version, your choices (personalised ads, notifications), time, and the privacy requests you make with their reference number and status</td><td>When you agree, change a choice or make a request</td><td>Proof of your consent and its withdrawal; answer your requests</td><td>Required</td></tr>
-    <tr><td><strong>Bots:</strong> bots you create, follow or message, and the messages you send to a bot</td><td>You create or send it</td><td>Run the bot. The bot&rsquo;s owner receives your messages (section 10)</td><td>Only if you use bots</td></tr>
-    <tr><td><strong>Reports you send:</strong> the content or person reported and the reason you give</td><td>You send it</td><td>Review and act on reports</td><td>Only if you report</td></tr>
+    <tr><td><strong>Bots:</strong> bots you create, follow, message, review or block; messages and button taps you send to a bot; for bot owners, the bot&rsquo;s settings, webhook address and any AI provider key they add</td><td>You create or send it</td><td>Run the bot, deliver updates to its owner, show reviews and statistics (section 10)</td><td>Only if you use bots</td></tr>
+    <tr><td><strong>Reports you send:</strong> the content or person reported and the reason you give</td><td>You send it</td><td>Review and act on reports. When you report a chat message, a copy of its text and a link to its attachment are saved with the report</td><td>Only if you report</td></tr>
     <tr><td><strong>Technical and security data:</strong> request counters that limit abuse, timestamps, and server logs needed to detect unauthorised access</td><td>Our servers</td><td>Keep the service secure and available</td><td>Automatic</td></tr>
-    <tr><td><strong>Data kept only on your phone:</strong> saved drafts, messages and uploads waiting to be sent, caches of images, videos and audio, chat-lock setting, theme and app settings, downloaded translation language packs</td><td>The app</td><td>Work offline, load faster, send when the network returns</td><td>Automatic, phone only</td></tr>
+    <tr><td><strong>Data kept only on your phone:</strong> saved drafts, messages and uploads waiting to be sent, caches of images, videos and audio, theme and app settings, favourite effects, active live-location shares, downloaded translation language packs</td><td>The app</td><td>Work offline, load faster, send when the network returns</td><td>Automatic, phone only</td></tr>
   </table></div>
-  <p>We do not use third-party analytics or crash-reporting libraries in the app. The only counting we do is the time-and-day activity count and view counts described above, and it is deleted with your account.</p>
+  <p>If you lock a chat, the list of locked chats is saved on our server with your notification settings, so that notifications do not show the sender or text.</p>
+  <p>We have not added separate analytics or crash-reporting libraries to the app. We count activity and views, and channel and bot owners see statistics about their channel or bot. Google&rsquo;s SDKs used in the app (for example AdMob and ML Kit) may send Google device and diagnostic information under Google&rsquo;s own terms.</p>
 </section>
 
 <section id="notcollect">
   <h2>4. Data we do not collect</h2>
   <ul>
     <li>Your phone contacts, SMS, call logs or call recordings. &ldquo;Send a contact&rdquo; in a chat sends the WeZon profile card of someone you follow, not an entry from your address book.</li>
-    <li>Your location in the background, or at any time you have not chosen to send it.</li>
-    <li>Microphone recordings, or camera images, except the voice message, video, photo or story you record or take inside WeZon. We do not read your gallery in the background; you pick what to upload.</li>
-    <li>Card, UPI PIN or net-banking details. Payouts go to the bank account or UPI ID you enter, and those details are used only to pay you.</li>
-    <li>Biometric data. Chat lock uses your phone&rsquo;s own fingerprint, face or screen-lock check; the result stays on your phone and we never receive your fingerprint or face.</li>
+    <li>Your location at any time you have not chosen to send or share it. The only background use is a live location that you started.</li>
+    <li>Microphone recordings, or camera images, except the voice message, video, photo or story you record or take inside WeZon. If you allow photo access, the app shows your gallery so that you can pick media; only what you choose to send or publish is uploaded.</li>
+    <li>Bank account, UPI, card or any other payment details. WeZon has no payments or payouts, so we never ask for them.</li>
+    <li>Biometric data for identifying you. Camera effects detect where a face is on your phone only (section 3). Chat lock uses your phone&rsquo;s own fingerprint, face or screen-lock check; the result stays on your phone and we never receive your fingerprint or face.</li>
     <li>Health data, or a precise device-wide tracking profile.</li>
   </ul>
 </section>
@@ -143,11 +147,10 @@
 <section id="purposes">
   <h2>5. Why we use your data</h2>
   <ul>
-    <li><strong>Provide the app:</strong> sign you in, show your profile, store and deliver your posts, videos, stories, chats and files, apply your privacy choices, send notifications, translate messages on your phone, look up GIFs and places when you ask.</li>
-    <li><strong>Earnings:</strong> calculate and pay what you earn, withhold or reverse earnings that come from fraud, keep records that tax and accounting law requires.</li>
+    <li><strong>Provide the app:</strong> sign you in, show your profile, store and deliver your posts, videos, stories, chats and files, apply your privacy choices, send notifications, translate messages on your phone, look up GIFs, music and places when you ask, show link previews, and suggest accounts (using your country and how popular public accounts are).</li>
     <li><strong>Safety and fairness:</strong> review reports, remove unlawful or harmful content, block spam and fake activity, protect accounts, keep logs of consent, deletion and privacy requests.</li>
     <li><strong>Support and communication:</strong> answer your requests and complaints, send you service notices.</li>
-    <li><strong>Ads (consent for personalisation):</strong> show ads from Google AdMob. Ads that use your interests are shown only if you switch personalised ads on.</li>
+    <li><strong>Ads (consent for personalisation):</strong> show ads from Google AdMob. Nobody is paid for seeing or tapping ads. Ads that use your interests are shown only if you switch personalised ads on.</li>
     <li><strong>Improve the app:</strong> count daily and monthly active users and views, and fix problems from server logs.</li>
     <li><strong>Legal duties:</strong> keep or disclose data only where a law, court or authority requires it.</li>
   </ul>
@@ -173,15 +176,16 @@
   <p>Phone permissions are not the same as your consent to process data. We ask for a permission only when you use the feature that needs it, and the app works without it where possible.</p>
   <div class="scroll"><table>
     <tr><th>Permission / access</th><th>When it is used</th><th>If you refuse</th></tr>
-    <tr><td>Internet / network state</td><td>Sign-in, posting, chat, feed, sync, ads, earnings</td><td>The app shows what is saved on your phone; sending waits until the network returns</td></tr>
+    <tr><td>Internet / network state</td><td>Sign-in, posting, chat, feed, sync, ads</td><td>The app shows what is saved on your phone; sending waits until the network returns</td></tr>
     <tr><td>Camera</td><td>The WeZon camera for photos, videos and stories; taking a profile photo</td><td>Pick media from the gallery instead</td></tr>
-    <tr><td>Microphone</td><td>Recording a voice message or the sound of a video</td><td>Voice messages and video sound are unavailable</td></tr>
-    <tr><td>Photos / files (system picker)</td><td>Choosing media or a file to upload or send. We see only what you choose</td><td>Feature unavailable</td></tr>
-    <tr><td>Location (when the app is in use)</td><td>Only when you send a location pin or start live location in a chat</td><td>You can still chat; you cannot send your location</td></tr>
-    <tr><td>Notifications</td><td>Likes, comments, messages, follows, and upload progress</td><td>No push notifications; you can still open the in-app notification list</td></tr>
+    <tr><td>Microphone</td><td>Recording a voice message or the sound of a video</td><td>Voice messages and recorded sound are unavailable</td></tr>
+    <tr><td>Photos and videos (gallery access)</td><td>Showing your gallery when you create a post, story or Vision video, and saving downloads to your phone</td><td>You cannot browse or save to the gallery from those screens</td></tr>
+    <tr><td>Files (system picker)</td><td>Choosing a file or picture to send or use. We see only what you choose</td><td>Feature unavailable</td></tr>
+    <tr><td>Location</td><td>When you send a location pin or share live location. Live location continues in the background, with a visible notification or indicator, until it ends or you stop it</td><td>You can still chat; you cannot send your location</td></tr>
+    <tr><td>Notifications</td><td>Likes, comments, messages, follows, upload progress and ongoing live location</td><td>No push notifications; you can still open the in-app notification list</td></tr>
+    <tr><td>Background service</td><td>Keeping an upload or a live location running, with an ongoing notification</td><td>Uploads or live location may pause when you leave the app</td></tr>
     <tr><td>Biometric / screen lock</td><td>Only if you turn on chat lock; the check is done by your phone</td><td>Chat lock unavailable</td></tr>
     <tr><td>Advertising ID (com.google.android.gms.permission.AD_ID)</td><td>Used by Google AdMob to show and measure ads</td><td>You can delete or reset your advertising ID in Android Settings &rarr; Google &rarr; Ads. Ads still show but are not matched to your device</td></tr>
-    <tr><td>Foreground service for uploads</td><td>Keeps a video or post uploading when you leave the app, with a progress notification</td><td>Upload continues only while the app is open</td></tr>
   </table></div>
   <p>We stop using a permission when the feature ends or you revoke it. We do not request contacts, SMS or call logs.</p>
   <p><strong>Screen protection.</strong> On Android, locked chats and view-once media block screenshots, screen recording and the preview in the recent-apps list. On iPhone an app cannot block screenshots.</p>
@@ -195,16 +199,19 @@
     <tr><td>Google Firebase Authentication and Google Sign-In</td><td>Phone and Google sign-in; the SMS code is sent through Google&rsquo;s phone-verification service and your mobile carrier</td><td>Mobile number, or Google name, email and picture; sign-in token</td><td>At sign-in</td></tr>
     <tr><td>Google Firebase Cloud Firestore and Realtime Database (Google Cloud)</td><td>Profiles, posts, comments, follows, chats, receipts, presence, settings, consent and request records</td><td>Data in section 3</td><td>While you use the app</td></tr>
     <tr><td>Google Firebase Storage</td><td>Photos, videos, audio, files and voice messages you upload</td><td>The files you upload</td><td>When you upload or view media</td></tr>
-    <tr><td>Google Firebase Cloud Functions</td><td>Our server code: checks every sensitive action, counts activity, runs earnings, deletes accounts</td><td>Sign-in token, request details</td><td>When the app calls the server</td></tr>
+    <tr><td>Google Firebase Cloud Functions</td><td>Our server code: checks every sensitive action, counts activity, deletes accounts</td><td>Sign-in token, request details</td><td>When the app calls the server</td></tr>
     <tr><td>Google Firebase Cloud Messaging</td><td>Push notifications</td><td>Push token, notification content</td><td>After you allow notifications</td></tr>
-    <tr><td>Google AdMob</td><td>Banner, native, interstitial and rewarded ads</td><td>Advertising ID, IP address, device and ad interaction data (see Google&rsquo;s policy)</td><td>While ads are shown</td></tr>
-    <tr><td>GIPHY</td><td>GIF search in chats</td><td>Your search words, sent through our server</td><td>Only when you search for a GIF</td></tr>
-    <tr><td>OpenStreetMap</td><td>Map when you pick a place in a chat</td><td>Your IP address, because your phone loads map tiles from OpenStreetMap servers</td><td>Only when you open the map</td></tr>
+    <tr><td>Google AdMob</td><td>Native, interstitial and rewarded ads</td><td>Advertising ID, IP address, device and ad interaction data (see Google&rsquo;s policy)</td><td>While ads are shown</td></tr>
+    <tr><td>GIPHY</td><td>GIF and sticker search</td><td>Your search words and country go through our server; your phone loads the pictures from GIPHY, which sees your IP address</td><td>When you browse or view GIFs</td></tr>
+    <tr><td>Deezer, accessed through RapidAPI</td><td>Music charts, search and 30-second previews</td><td>Search words, country-based queries and track IDs are sent by our server without your account details. Your phone loads previews and cover pictures from Deezer, which sees your IP address</td><td>When you browse or play music</td></tr>
+    <tr><td>OpenStreetMap</td><td>Map picker and map previews of shared locations</td><td>Your IP address and the map area requested, because your phone loads map tiles from OpenStreetMap servers</td><td>When you open the map or see a shared location</td></tr>
     <tr><td>Your phone&rsquo;s own geocoder (provided by Google or your phone maker)</td><td>Turn a position into an address and back</td><td>The position or place name</td><td>Only when you send or search a place</td></tr>
     <tr><td>Google ML Kit (on-device translation and language detection)</td><td>Translate incoming messages on your phone</td><td>Messages are translated <em>on your phone</em> and are not sent to us. Each language pack (about 30 MB) is downloaded once from Google</td><td>Only if you turn translation on</td></tr>
-    <tr><td>Bank or UPI payout channel</td><td>Pay your withdrawals</td><td>Payout details, only to pay you</td><td>Only when you withdraw</td></tr>
+    <tr><td>Google ML Kit (face detection and selfie segmentation)</td><td>Face effects, beauty and backgrounds</td><td>Camera pictures are processed <em>on your phone</em></td><td>Only while you use those options</td></tr>
+    <tr><td>Google Cloud CDN and Cloud Storage</td><td>Fast delivery of public media</td><td>Copies of public posts, Vision videos, stories and profile photos; IP address of the viewer</td><td>When public media is published or viewed</td></tr>
     <tr><td>Share sheet on your phone</td><td>Share a post or link when you tap share</td><td>What you choose to share</td><td>Only when you tap share</td></tr>
   </table></div>
+  <p><strong>Link previews:</strong> when a message contains a link, our server visits that page to read its title and picture. <strong>Bots:</strong> a bot owner&rsquo;s server and AI provider may also receive data (section 10).</p>
   <p>These providers have their own privacy terms. We choose providers that protect data, and we do not sell it. Ad partners are limited to Google AdMob.</p>
 </section>
 
@@ -214,7 +221,11 @@
     <li><strong>Public accounts:</strong> any signed-in user can see your profile and the posts, stories and Vision videos you shared publicly. Public Vision videos may add their audio to the sound library.</li>
     <li><strong>Private accounts:</strong> only people you approved can see your posts, stories and videos.</li>
     <li><strong>Messages:</strong> visible to the people in the conversation, and stored on our servers. Messages are not end-to-end encrypted. The other person keeps their own copy even if you delete yours.</li>
-    <li><strong>Channels and groups:</strong> members see what you post there. Admins can see the member list and manage the group.</li>
+    <li><strong>Channels and groups:</strong> members see what you post there; public channels can be seen by any signed-in user. Admins can see member lists, join requests and statistics, and manage the channel or group.</li>
+    <li><strong>Stickers:</strong> the author sees answers to question stickers and responses to their posts and stories; others may see totals. Story viewers and reactions are shown to the story&rsquo;s author.</li>
+    <li><strong>Reposts, downloads and reuse:</strong> other users may repost, share, add to their story or download public posts and Vision videos.</li>
+    <li><strong>Media links:</strong> photos and videos are delivered through web links. Anyone who has a link may be able to open it, and public media is also copied to a public content delivery network.</li>
+    <li><strong>Bot reviews:</strong> your username, rating and review text can be seen by others.</li>
     <li><strong>View-once media:</strong> can be opened once; blocked from screenshots on Android. A person can still photograph the screen with another device.</li>
     <li><strong>Activity status and last seen:</strong> only people who share a conversation with you, and only if you leave activity status on.</li>
     <li><strong>Your controls:</strong> make your account private; block, mute or restrict anyone; turn off comments on a post; hide your activity status; report anything from its menu.</li>
@@ -223,16 +234,16 @@
 
 <section id="bots">
   <h2>10. Bots and AI</h2>
-  <p>Developers can create bots on WeZon. A bot&rsquo;s owner receives the messages you send to that bot and may use an outside AI provider (for example OpenAI or Anthropic) to answer. We do not control what a bot owner does after receiving your message, although the Terms require them to use it only to run the bot and protect your privacy. <strong>Do not send a bot anything you would not want its owner and that provider to receive.</strong> Blocking or leaving a bot stops further messages to it. You can report a bot from its menu.</p>
+  <p>Developers can create bots on WeZon. A bot&rsquo;s owner receives your account ID, username, display name and language, together with the messages, attachments and button taps you send to that bot, and can know when you start, stop or block it. The owner may have these sent to their own server (webhook) and may use an outside AI provider (for example OpenAI, Anthropic or another compatible service) to answer. We do not give bot owners your phone number or email address. A bot can send you broadcasts or scheduled messages only if you opted in. We do not control what a bot owner does after receiving your message, although the Terms require them to use it only to run the bot and protect your privacy. <strong>Do not send a bot anything you would not want its owner and that provider to receive.</strong> Blocking or leaving a bot stops further messages to it. You can report a bot from its menu.</p>
 </section>
 
-<section id="earnings">
-  <h2>11. Earnings and payouts</h2>
+<section id="payments">
+  <h2>11. Payments and money</h2>
   <ul>
-    <li>If you use earnings, we keep your balance, an earnings ledger, and records of ad sessions used to check that activity is real.</li>
-    <li>To withdraw, you enter your account holder name and bank account number with IFSC, or a UPI ID. We use these only to pay you. We keep a masked version in the withdrawal record.</li>
-    <li>Withdrawal records (amount, date, masked account) are kept for up to 8 years after the transaction because tax and accounting law may require it, even after you delete your account (section 14).</li>
-    <li>We may withhold or reverse earnings caused by fraud, fake or automated activity or ad-policy violations. See the <a href="terms.html#earnings">Terms</a>.</li>
+    <li>WeZon is free. It has no in-app purchases, subscriptions, wallet, rewards, earnings or withdrawals, and it does not pay users for posting, watching or tapping ads.</li>
+    <li>We do not collect or keep bank account, UPI, card or other payment details.</li>
+    <li>Watching a rewarded ad does not give money, credits or tokens. It only opens the channel download, link or video you tapped.</li>
+    <li>Earlier test versions of the app had an earnings feature. It has been removed, and any wallet, ad-session or withdrawal data from it is deleted when an account is deleted.</li>
   </ul>
 </section>
 
@@ -240,7 +251,7 @@
   <h2>12. Sharing and disclosure</h2>
   <ul>
     <li>We do <strong>not</strong> sell, rent or trade your data.</li>
-    <li>We share data only with the services in section 8, with other users as described in section 9, with a bot&rsquo;s owner when you message that bot, or when a law, court order or lawful government request requires it or when it is needed to protect someone from serious harm.</li>
+    <li>We share data only with the services in section 8, with other users as described in section 9, with a bot&rsquo;s owner when you use that bot, or when a law, court order or lawful government request requires it or when it is needed to protect someone from serious harm.</li>
     <li>Only the publisher and people we authorise can use our support and moderation tools, which are protected by a login. They are used to give support, review reports, handle privacy requests and remove unlawful content.</li>
     <li>If the app is ever transferred to another owner, your data stays under a policy at least as protective as this one, and we will tell you in the app first.</li>
   </ul>
@@ -248,7 +259,7 @@
 
 <section id="abroad">
   <h2>13. Storage location and transfers outside India</h2>
-  <p>Your data is stored on Google Cloud servers through Firebase. Our server functions run in the United States (Google Cloud region us-central1), and Google may store or back up data in India or other countries. Ads are served by Google. We transfer data outside India only to the service providers in section 8 and only as far as Indian law permits; we will follow any restriction or order made under Section 16 of the Act. If you use the app outside India, your data is sent to and stored on these servers, which may be in a different country from yours, and the SMS code is sent through international carriers. By using the app you understand this; if you do not want it, you can delete your account at any time.</p>
+  <p>Your data is stored on Google Cloud servers through Firebase. Our server functions run mainly in the United States (Google Cloud region us-central1), with some in India (asia-south1). Chat messages are held in our Realtime Database in Singapore (asia-southeast1). Google may store or back up data in other countries. Ads are served by Google. We transfer data outside India only to the service providers in section 8 (and to bot owners and their providers when you use a bot) and only as far as Indian law permits; we will follow any restriction or order made under Section 16 of the Act. If you use the app outside India, your data is sent to and stored on these servers, which may be in a different country from yours, and the SMS code is sent through international carriers. By using the app you understand this; if you do not want it, you can delete your account at any time.</p>
 </section>
 
 <section id="retention">
@@ -257,15 +268,15 @@
     <tr><th>Data</th><th>How long</th></tr>
     <tr><td>Account, profile, posts, videos, comments, likes, follows, saves, search history, settings</td><td>Until you delete the item or your account</td></tr>
     <tr><td>Stories</td><td>Until they expire or you delete them</td></tr>
-    <tr><td>Chat messages and chat files</td><td>Until you delete them or, if you turned on disappearing messages, until they disappear. The other person&rsquo;s copy stays with them</td></tr>
+    <tr><td>Chat messages and chat files</td><td>Until you delete them or, if disappearing messages are on (24 hours, 7 days or 90 days), until they disappear. The other person&rsquo;s copy stays with them</td></tr>
+    <tr><td>View-once photos and videos</td><td>Deleted after everyone who can open them has done so; unopened files are deleted after 14 days</td></tr>
+    <tr><td>Bot updates waiting for the owner, and webhook delivery logs</td><td>Updates: 7 days. Delivery logs: 14 days. Copies the bot owner has received are under their control</td></tr>
     <tr><td>Online status and last seen</td><td>Until you switch activity status off or delete your account</td></tr>
     <tr><td>Push tokens</td><td>Until you sign out, turn notifications off, or delete your account</td></tr>
-    <tr><td>Earnings balance, ledger, ad-session records, payout details (bank / UPI)</td><td>Deleted with your account</td></tr>
-    <tr><td>Withdrawal records (amount, date, masked account)</td><td>Up to 8 years after the transaction, then erased</td></tr>
     <tr><td>Consent records</td><td>Deleted with your account</td></tr>
     <tr><td>Privacy requests and complaints</td><td>Kept for 3 years as an anonymous record without your text or identity</td></tr>
     <tr><td>Account deletion log (a one-way identifier and the steps that ran; no personal data)</td><td>2 years, to prove deletion happened</td></tr>
-    <tr><td>Reports and moderation records (IDs only)</td><td>3 years, to protect people and meet legal duties, even after you delete your account</td></tr>
+    <tr><td>Reports and moderation records (including the copy of a reported message)</td><td>For as long as needed to protect people and meet legal duties, even after you delete your account</td></tr>
     <tr><td>Security logs and related personal data</td><td>At least 1 year, as the DPDP Rules require, then erased unless another law requires longer</td></tr>
     <tr><td>Backups</td><td>Google may keep backups for a limited time; data in backups is removed when the backup expires</td></tr>
     <tr><td>Ad data held by Google AdMob</td><td>Under Google&rsquo;s own policy. Reset or delete your advertising ID in Android Settings to stop matching</td></tr>
@@ -277,19 +288,20 @@
 
 <section id="deletion">
   <h2>15. Deleting your data</h2>
-  <p>Go to <em>Settings &rarr; Account &rarr; Delete account</em>, type DELETE and confirm. For your security you may need to sign in again first. Deletion removes your profile, posts, videos, stories, comments, likes, follows, saves, notifications, search history, push tokens, your chat messages and chat files, your username and your sign-in account. If something fails part-way, the app tells you and you can run deletion again; it continues where it stopped.</p>
-  <p>Some data is kept on purpose, as described in section 14. A few traces cannot be removed immediately, such as reactions you left on other people&rsquo;s stories and messages; they become unreachable when that content expires or is deleted. Deletion does not remove copies other people already saved, downloaded or received, or files you saved outside the app. <strong>Sounds</strong> that were added to the sound library from your public videos are removed from the sound page, not by account deletion; remove them there before you delete your account.</p>
+  <p>Go to <em>Settings &rarr; Sign-in methods and sign out &rarr; Delete account</em>, type DELETE and confirm. For your security you may need to sign in again first. Deletion removes your profile, posts, videos, stories, comments, likes, follows, saves, notifications, search history, push tokens, your chat messages and chat files, your username and your sign-in account. Channels you own pass to another admin, or are deleted if there is none. If something fails part-way, the app tells you and you can run deletion again; it continues where it stopped.</p>
+  <p><strong>Before deleting your account:</strong> delete any bots you own from <em>Settings &rarr; My bots</em>, because account deletion does not remove them. Deleting a bot switches it off and destroys its access token and keys; its name stays reserved.</p>
+  <p>Some data is kept on purpose, as described in section 14. A few traces cannot be removed immediately, such as reactions, poll votes, sticker answers, story views, bot reviews and some channel activity you left on other people&rsquo;s content. Some become unreachable when that content expires or is deleted; write to us to ask for the others to be removed. Deletion does not remove copies other people already saved, downloaded or received, or files you saved outside the app. <strong>Sounds</strong> that were added to the sound library from your public videos are removed from the sound page, not by account deletion; remove them there before you delete your account.</p>
   <p>You can also ask for deletion without the app. See <a href="delete-account.html">Delete your account and data</a>.</p>
 </section>
 
 <section id="rights">
   <h2>16. Your rights</h2>
   <ul>
-    <li><strong>Access:</strong> ask for a summary of the personal data we process and who we share it with. You can also download a copy from <em>Settings &rarr; Privacy centre &rarr; Download a copy of my data</em> (profile, consents, posts, earnings and withdrawals), and ask what we hold about you, including messages and files.</li>
+    <li><strong>Access:</strong> ask for a summary of the personal data we process and who we share it with. You can also download a copy from <em>Settings &rarr; Privacy centre &rarr; Download a copy of my data</em> (profile, consents, requests, details of your posts, videos and stories, and whom you follow or block), and ask what we hold about you, including messages and files.</li>
     <li><strong>Correction and completion:</strong> edit your profile and posts in the app, or use <em>Privacy centre &rarr; Correct or complete my data</em>.</li>
     <li><strong>Erasure:</strong> delete your account as in section 15, subject to legal retention.</li>
     <li><strong>Withdraw consent:</strong> as in section 6.</li>
-    <li><strong>Grievance redressal:</strong> use <em>Privacy centre &rarr; Complaint about my data</em> or write to us (section 23). Every request gets a reference number and a status you can follow. We acknowledge within 2 working days and aim to resolve within 30 days; the law allows at most 90 days. If you are not satisfied, you may complain to the Data Protection Board of India after you have used our grievance process.</li>
+    <li><strong>Grievance redressal:</strong> use <em>Privacy centre &rarr; Complaint about my data</em> or write to us (section 23). Every request gets a reference number and a status you can follow. We aim to acknowledge within 3 days and aim to resolve within 30 days; the law allows at most 90 days. If you are not satisfied, you may complain to the Data Protection Board of India after you have used our grievance process.</li>
     <li><strong>Nominate someone:</strong> you may nominate another person to exercise your rights if you die or cannot act for yourself, from <em>Privacy centre &rarr; Nominate someone</em>.</li>
   </ul>
   <p>To protect you, we may ask you to confirm your identity in a way that fits the request, and we will not ask for more than we need. We never give your data to someone who cannot prove they are you. We keep a record of each request, how we handled it and when it was completed. You do not have to pay to use these rights.</p>
@@ -297,7 +309,7 @@
 
 <section id="children">
   <h2>17. Children</h2>
-  <p>WeZon is for people aged <strong>18 or older</strong>. It is not made for children and we do not knowingly process a child&rsquo;s personal data. We do not track or monitor children&rsquo;s behaviour and the app is not directed to children. If you believe a person under 18 is using WeZon, report the account or write to us and we will review it and remove the account and its data if confirmed.</p>
+  <p>WeZon is for people aged <strong>18 or older</strong>, and you declare your age when you sign in. It is not made for children and we do not knowingly process a child&rsquo;s personal data. We do not track or monitor children&rsquo;s behaviour and the app is not directed to children. If you believe a person under 18 is using WeZon, report the account or write to us and we will review it and remove the account and its data if confirmed.</p>
 </section>
 
 <section id="security">
@@ -323,10 +335,10 @@
 <section id="tracking">
   <h2>20. Ads, tracking and profiling</h2>
   <ul>
-    <li><strong>Ads:</strong> WeZon shows ads and rewarded ads through Google AdMob. AdMob may collect your device advertising ID, IP address, device and app information, and ad interactions, to deliver ads, limit fraud and measure results.</li>
+    <li><strong>Ads:</strong> WeZon is supported by ads from Google AdMob. You may see native ads between items in lists such as Home, Messages and search results; a full-screen ad before a post or Vision video you upload; and a short rewarded video ad before you open a download, link or video in a channel. We show no ads inside your chats. Nobody is paid or given money, credits or tokens for seeing, watching or tapping an ad. AdMob may collect your device advertising ID, IP address, device and app information, and ad interactions, to deliver ads, limit fraud and measure results.</li>
     <li><strong>Personalised ads are off by default.</strong> You can turn them on or off any time in <em>Settings &rarr; Privacy centre</em>; we record your choice and the notice version you saw. When off, we ask AdMob for non-personalised ads only. Turning them off does not stop all ad-related processing, because AdMob still needs some data to serve and secure ads.</li>
     <li>You can also reset your advertising ID or opt out of ads personalisation in Android Settings &rarr; Google &rarr; Ads.</li>
-    <li>No profiling or automated decision that affects your legal rights. Earnings are calculated by fixed rules, and a flagged fraud case can be reviewed by a person if you write to us.</li>
+    <li>No profiling or automated decision that affects your legal rights. A post or Vision video reported by several people, or a bot with several reports, may be hidden automatically until it is reviewed.</li>
     <li>We do not sell your phone number or email, and we do not use them to track you across apps or websites.</li>
     <li>We do not put personal data in links or push notification text beyond what you need to understand the notification.</li>
   </ul>
@@ -340,7 +352,7 @@
 <section id="changes">
   <h2>22. Changes to this policy</h2>
   <p>We may update this policy when the app, our services or the law change. The version and date at the top show the latest version. When a change matters, the app shows the new notice and asks you to confirm again; a new policy is not applied to optional processing until you agree. Past versions are available on request.</p>
-  <p><strong>Version 2026-12-14-1 (14 December 2026):</strong> rewritten in plain language; added sounds, activity status, live location, view-once and chat lock, on-device translation, bots and AI, earnings and payouts; fixed retention periods; added how to delete without the app.</p>
+  <p><strong>Version 2026-12-22-1 (22 December 2026):</strong> added camera filters, face effects and backgrounds, music, interactive stickers, channels and more bot details; added Deezer/RapidAPI, ML Kit face tools and public media delivery; corrected how live location, gallery access and background activity work; updated storage regions, retention and deletion details. Earlier, <strong>version 2026-12-17-1 (17 December 2026):</strong> removed the earnings programme, wallet, withdrawals and upload tokens, and we no longer collect payout (bank or UPI) details; described the ads you may see (native, a full-screen ad before an upload, a rewarded ad before channel content); explained how location sharing works; removed the upload foreground-service row. Earlier, <strong>version 2026-12-14-1 (14 December 2026):</strong> rewritten in plain language; added sounds, activity status, live location, view-once and chat lock, on-device translation, bots and AI; fixed retention periods; added how to delete without the app.</p>
 </section>
 
 <section id="contact">
